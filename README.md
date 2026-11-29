@@ -82,6 +82,7 @@
 | [0841-keys-and-rooms](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1791-find-center-of-star-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2076-process-restricted-friend-requests) |
 ## Array
 |  |
 | ------- |
@@ -285,6 +286,7 @@
 | [0695-max-area-of-island](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search
 |  |
