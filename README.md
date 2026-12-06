@@ -88,6 +88,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
 ## Array
 |  |
 | ------- |
@@ -118,6 +119,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2248-intersection-of-multiple-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2248-intersection-of-multiple-arrays) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -198,6 +200,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -553,4 +556,16 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
