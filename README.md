@@ -124,6 +124,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2248-intersection-of-multiple-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2248-intersection-of-multiple-arrays) |
+| [2256-minimum-average-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2448-minimum-cost-to-make-array-equal) |
@@ -408,6 +409,7 @@
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2256-minimum-average-difference) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3364-minimum-positive-sum-subarray](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3364-minimum-positive-sum-subarray) |
 ## Backtracking
