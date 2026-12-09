@@ -26,6 +26,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -126,6 +127,7 @@
 | [2248-intersection-of-multiple-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -174,6 +176,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2248-intersection-of-multiple-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2248-intersection-of-multiple-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -573,4 +576,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
