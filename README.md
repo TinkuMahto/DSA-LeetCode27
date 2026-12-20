@@ -133,6 +133,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2104-sum-of-subarray-ranges) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2248-intersection-of-multiple-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2256-minimum-average-difference) |
@@ -463,6 +464,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -541,6 +543,7 @@
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0654-maximum-binary-tree) |
+| [2104-sum-of-subarray-ranges](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
