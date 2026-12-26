@@ -1,27 +1,22 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        int n = bulbs.size();
-        Map<Integer, Integer> map = new HashMap<>();
+
+        boolean[] status = new boolean[101];
         for(int bulb : bulbs) {
-            if(map.containsKey(bulb)){
-                if(map.get(bulb) == 1){
-                    map.put(bulb,0);
-                }else{
-                    map.put(bulb,1);
-                }
-                    
+            if(status[bulb]) {
+                status[bulb] = false;
             }else{
-                map.put(bulb,1);
+                status[bulb] = true;
             }
         }
-
         List<Integer> list = new ArrayList<>();
-        map.forEach((key,value)->{
-            if(map.get(key) == 1) {
-                list.add(key);
+        for(int i=0; i<101; i++){
+            if(status[i]) {
+                list.add(i);
             }
-        });
-        Collections.sort(list);
+        }
         return list;
+
     }
+
 }
