@@ -39,6 +39,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -95,6 +96,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3894-traffic-signal-color) |
 ## Graph Theory
 |  |
 | ------- |
@@ -433,6 +435,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
