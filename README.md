@@ -128,6 +128,7 @@
 | [0283-move-zeroes](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0303-range-sum-query-immutable) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0463-island-perimeter) |
@@ -383,6 +384,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0169-majority-element) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1202-smallest-string-with-swaps) |
