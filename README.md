@@ -122,6 +122,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0130-surrounded-regions) |
 | [0169-majority-element](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0238-product-of-array-except-self) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -198,6 +199,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0133-clone-graph](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0133-clone-graph) |
 | [0169-majority-element](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0219-contains-duplicate-ii) |
 | [0819-most-common-word](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0819-most-common-word) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0997-find-the-town-judge](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0997-find-the-town-judge) |
@@ -428,6 +430,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0219-contains-duplicate-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3364-minimum-positive-sum-subarray) |
