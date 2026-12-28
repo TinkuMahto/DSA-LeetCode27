@@ -127,6 +127,7 @@
 | [0238-product-of-array-except-self](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0303-range-sum-query-immutable) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0463-island-perimeter) |
@@ -203,6 +204,7 @@
 | [0133-clone-graph](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0133-clone-graph) |
 | [0169-majority-element](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0219-contains-duplicate-ii) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0819-most-common-word](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0819-most-common-word) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0997-find-the-town-judge](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0997-find-the-town-judge) |
@@ -367,6 +369,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1201-ugly-number-iii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1201-ugly-number-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -379,6 +382,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0169-majority-element) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1202-smallest-string-with-swaps) |
@@ -405,6 +409,7 @@
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1961-check-if-string-is-a-prefix-of-array) |
