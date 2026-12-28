@@ -48,6 +48,7 @@
 | [0032-longest-valid-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0119-pascals-triangle-ii) |
 | [0509-fibonacci-number](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0746-min-cost-climbing-stairs) |
@@ -116,6 +117,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0119-pascals-triangle-ii) |
 | [0130-surrounded-regions](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0130-surrounded-regions) |
 | [0238-product-of-array-except-self](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0238-product-of-array-except-self) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
