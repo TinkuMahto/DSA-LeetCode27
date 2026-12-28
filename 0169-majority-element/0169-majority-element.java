@@ -1,19 +1,21 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        int n = nums.length;
-        int result = -1;
-        HashMap<Integer, Integer> map = new HashMap<>();
+        
+        //Boyer-Moore Voting Algorithm
+    
+        int candidate = 0;
+        int count = 0;
 
-        //find the frequency of each elements
-        for (int num : nums) {
-            map.put(num, map.getOrDefault(num, 0) + 1);
-        }
-        //check the majoruty element
-        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
-            if (entry.getValue() > n / 2) {
-                return entry.getKey();
+        for(int num : nums) {
+            if(count == 0) {
+                candidate = num;
+            }
+            if(candidate == num) {
+                count++;
+            }else{
+                count--;
             }
         }
-        return -1;
+        return candidate;
     }
 }
