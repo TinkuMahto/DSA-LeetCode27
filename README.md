@@ -126,6 +126,7 @@
 | [0228-summary-ranges](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0303-range-sum-query-immutable) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0463-island-perimeter) |
@@ -477,6 +478,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0303-range-sum-query-immutable) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2256-minimum-average-difference) |
@@ -608,6 +610,7 @@
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0303-range-sum-query-immutable) |
 | [1357-apply-discount-every-n-orders](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1357-apply-discount-every-n-orders) |
 ## Combinatorics
 |  |
