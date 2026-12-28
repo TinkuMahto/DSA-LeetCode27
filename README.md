@@ -125,6 +125,7 @@
 | [0219-contains-duplicate-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0463-island-perimeter) |
@@ -402,6 +403,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0283-move-zeroes) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1961-check-if-string-is-a-prefix-of-array) |
