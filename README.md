@@ -136,6 +136,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0463-island-perimeter) |
 | [0500-keyboard-row](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0500-keyboard-row) |
+| [0506-relative-ranks](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0506-relative-ranks) |
 | [0654-maximum-binary-tree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0654-maximum-binary-tree) |
 | [0695-max-area-of-island](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0733-flood-fill) |
@@ -392,6 +393,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0506-relative-ranks](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0506-relative-ranks) |
 | [1096-brace-expansion-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -540,6 +542,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0506-relative-ranks](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0506-relative-ranks) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
