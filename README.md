@@ -137,6 +137,7 @@
 | [0463-island-perimeter](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0463-island-perimeter) |
 | [0500-keyboard-row](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0561-array-partition) |
 | [0654-maximum-binary-tree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0654-maximum-binary-tree) |
 | [0695-max-area-of-island](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0733-flood-fill) |
@@ -394,6 +395,7 @@
 | [0414-third-maximum-number](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0561-array-partition) |
 | [1096-brace-expansion-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -429,6 +431,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -690,4 +693,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
