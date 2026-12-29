@@ -10,6 +10,7 @@
 | [0022-generate-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0032-longest-valid-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0301-remove-invalid-parentheses) |
+| [0500-keyboard-row](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0500-keyboard-row) |
 | [0678-valid-parenthesis-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0678-valid-parenthesis-string) |
 | [0819-most-common-word](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0819-most-common-word) |
 | [0856-score-of-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0856-score-of-parentheses) |
@@ -134,6 +135,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0463-island-perimeter) |
+| [0500-keyboard-row](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0500-keyboard-row) |
 | [0654-maximum-binary-tree](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0654-maximum-binary-tree) |
 | [0695-max-area-of-island](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0733-flood-fill) |
@@ -209,6 +211,7 @@
 | [0169-majority-element](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0219-contains-duplicate-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0500-keyboard-row](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0500-keyboard-row) |
 | [0819-most-common-word](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0819-most-common-word) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0997-find-the-town-judge](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0997-find-the-town-judge) |
