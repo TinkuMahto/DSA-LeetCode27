@@ -9,6 +9,7 @@
 | [0020-valid-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0032-longest-valid-parentheses) |
+| [0168-excel-sheet-column-title](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0168-excel-sheet-column-title) |
 | [0301-remove-invalid-parentheses](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0301-remove-invalid-parentheses) |
 | [0500-keyboard-row](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0500-keyboard-row) |
 | [0678-valid-parenthesis-string](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0678-valid-parenthesis-string) |
@@ -80,6 +81,7 @@
 | [0012-integer-to-roman](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0070-climbing-stairs) |
+| [0168-excel-sheet-column-title](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0168-excel-sheet-column-title) |
 | [0319-bulb-switcher](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TinkuMahto/LeetCodeAutoSync/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
