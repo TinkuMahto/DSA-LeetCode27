@@ -1,23 +1,21 @@
 class Solution {
     public int secondHighest(String s) {
-        int large = -1;
-        int secondLarge = -1;
-        HashSet<Integer> set = new HashSet<>();
-        for(int i=0; i<=9; i++) {
-            set.add(i);
-        }
+        int first = -1;
+        int second = -1;
         for(int i=0;i<s.length(); i++) {
-            int  val = s.charAt(i) - '0';
-            if(set.contains(val)) {
-                if(val > large){
-                    secondLarge = large;
-                    large = val;
-                }else if(val != large && val > secondLarge ) {
-                    secondLarge = val;
+            char ch = s.charAt(i);
+
+            if(Character.isDigit(ch)) {
+                int num = ch - '0';
+                if(num > first){
+                    second = first;
+                    first = num;
+                }else if(num != first && num > second ) {
+                    second = num;
                 }
             }
         }
-        return secondLarge;
+        return second;
 
 
     }
